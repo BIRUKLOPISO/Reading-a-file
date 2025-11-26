@@ -1,0 +1,4 @@
+What is the name of the person you saw yesterday?
+I don't remember it.
+The conversation is over here.
+A simple practical session for python.
